@@ -2461,6 +2461,7 @@ namespace WasatchNET
             featureMaskXS.AuxButtonLaserControl = json.AuxButtonLaserControl;
             featureMaskXS.DisableLaserSubSystem = json.DisableLaserSubSystem;
             featureMaskXS.KeepAccessory5VOnDisconnect = json.KeepAccessory5VOnDisconnect;
+            featureMaskXS.DisableDetector = json.DisableDetector;
 
             wavecalCoeffs[0] = (float)json.WavecalCoeffs[0];
             wavecalCoeffs[1] = (float)json.WavecalCoeffs[1];
@@ -2794,6 +2795,7 @@ namespace WasatchNET
                 json.AuxButtonLaserControl = featureMaskXS.AuxButtonLaserControl;
                 json.DisableLaserSubSystem = featureMaskXS.DisableLaserSubSystem;
                 json.KeepAccessory5VOnDisconnect = featureMaskXS.KeepAccessory5VOnDisconnect;
+                json.DisableDetector = featureMaskXS.DisableDetector;
             }
 
             json.LaserWarmupS = laserWarmupSec;
