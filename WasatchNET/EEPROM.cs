@@ -2510,6 +2510,7 @@ namespace WasatchNET
             featureMaskXS.AuxButtonLaserControl = json.AuxButtonLaserControl;
             featureMaskXS.DisableLaserSubSystem = json.DisableLaserSubSystem;
             featureMaskXS.KeepAccessory5VOnDisconnect = json.KeepAccessory5VOnDisconnect;
+            featureMaskXS.DisableDetector = json.DisableDetector;
 
             wavecalCoeffs[0] = (float)json.WavecalCoeffs[0];
             wavecalCoeffs[1] = (float)json.WavecalCoeffs[1];
