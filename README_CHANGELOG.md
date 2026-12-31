@@ -1,4 +1,12 @@
 # Wasatch.NET Changelog
+- 2026-12-30 2.5.33
+	- small fix for EEPROM format 19 for SW release (skips adds from other 2.5.3x releases)
+- 2026-XX-XX 2.5.32
+	- internal release
+- 2026-XX-XX 2.5.31
+	- internal release
+- 2026-XX-XX 2.5.30
+	- internal release
 - 2026-09-08 2.5.29
 	- internal release
 	- fixed Andor camera type surfacing
